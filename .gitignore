@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+dist/
+coverage/
+
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.DS_Store
+.claude/settings.local.json
